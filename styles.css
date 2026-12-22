@@ -171,3 +171,20 @@
 @media(prefers-reduced-motion:reduce){
   .hero-showcase h1,.hero-showcase h1 i,.hero-showcase .gold{animation:none}
 }
+
+
+/* Use the church-provided pastor photograph as the full-screen hero image */
+.hero-showcase .hero-bg{
+  background:
+    linear-gradient(180deg,rgba(3,12,30,.30) 0%,rgba(3,12,30,.16) 42%,rgba(3,12,30,.52) 100%),
+    linear-gradient(90deg,rgba(3,12,30,.22),rgba(3,12,30,.12) 55%,rgba(3,12,30,.20)),
+    url('https://hope-for-life-international.pages.dev/pastor-hero.webp.jpg') center 34%/cover no-repeat !important;
+}
+.hero-frame{display:none!important}
+.hero-showcase{min-height:100svh;height:100svh}
+.hero-showcase .hero-content{z-index:3}
+.hero-showcase h1{text-shadow:0 4px 26px rgba(0,0,0,.38)}
+@media(max-width:680px){
+ .hero-showcase .hero-bg{background-position:center 32%}
+ .hero-showcase h1{font-size:clamp(54px,13vw,84px)}
+}
