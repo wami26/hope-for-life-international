@@ -295,3 +295,65 @@
  .invitation-track span{font-size:8px;letter-spacing:.09em;padding-right:38px}
 }
 @media(prefers-reduced-motion:reduce){.invitation-track{animation:none;transform:none}}
+
+
+/* Editorial typography refinement — richer, more intentional type throughout */
+:root{--serif:"Playfair Display",Georgia,serif}
+body{font-family:var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.hero-showcase h1{
+  font-family:var(--serif)!important;
+  font-weight:600!important;
+  font-size:clamp(66px,9.1vw,124px)!important;
+  line-height:.98!important;
+  letter-spacing:-.055em!important;
+  text-shadow:0 5px 30px rgba(0,0,0,.42)!important;
+}
+.hero-showcase h1 i{
+  font-family:var(--serif)!important;
+  font-style:italic!important;
+  font-weight:500!important;
+  letter-spacing:-.065em!important;
+  color:#f0c968!important;
+  text-shadow:0 3px 24px rgba(0,0,0,.3);
+}
+.hero-invitation{margin-top:34px!important;padding:14px 0!important}
+.invitation-track span{font-size:10px!important;letter-spacing:.16em!important}
+.section h2,.contact h2,.storytext h2,.gather h2,.modal h2{
+  font-family:var(--serif)!important;
+  font-weight:600!important;
+  letter-spacing:-.045em!important;
+  line-height:1.04!important;
+}
+.section h2 i,.contact h2 i,.storytext h2 i,.gather h2 i,.modal h2 i{
+  font-style:italic!important;
+  font-weight:500!important;
+}
+.section>.eyebrow,.sectionhead>.eyebrow,.storytext>.eyebrow,.contact .eyebrow,.gather .eyebrow{
+  letter-spacing:.24em!important;
+  font-size:9px!important;
+}
+.two .lead{font-family:var(--serif)!important;font-size:20px!important;line-height:1.65!important}
+.two p:not(.lead),.storytext>p:not(.eyebrow),.sectionhead>p,.media p:not(.eyebrow),.contact>div>p:not(.eyebrow){
+  font-size:13px!important;line-height:2!important;letter-spacing:.005em
+}
+.values span{font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:#43536a}
+.card h3,.media h3{font-family:var(--serif)!important;letter-spacing:-.035em!important;line-height:1.08!important}
+.card small{letter-spacing:.19em!important}
+.button{letter-spacing:.1em;text-transform:uppercase}
+.under{letter-spacing:.08em}
+footer p{font-family:var(--serif)!important;font-size:21px!important}
+@media(max-width:680px){
+ .hero-showcase h1{font-size:clamp(58px,14vw,88px)!important;line-height:1.02!important}
+ .hero-invitation{margin-top:25px!important}
+ .invitation-track span{font-size:8px!important}
+ .two .lead{font-size:18px!important}
+}
+
+/* The uploaded pastor portrait replaces the previous stock hero photograph */
+.hero-showcase .hero-bg{
+  background:
+    linear-gradient(180deg,rgba(3,12,30,.30) 0%,rgba(3,12,30,.18) 42%,rgba(3,12,30,.55) 100%),
+    linear-gradient(90deg,rgba(3,12,30,.30),rgba(3,12,30,.10) 58%,rgba(3,12,30,.22)),
+    url('./pastor.png') center 34%/cover no-repeat!important;
+}
+@media(max-width:680px){.hero-showcase .hero-bg{background-position:center 32%}}
