@@ -192,3 +192,67 @@
 /* Ensure the local hero asset is loaded from the deployed site root */
 .hero-showcase .hero-bg{background-image:linear-gradient(180deg,rgba(3,12,30,.30) 0%,rgba(3,12,30,.16) 42%,rgba(3,12,30,.52) 100%),linear-gradient(90deg,rgba(3,12,30,.22),rgba(3,12,30,.12) 55%,rgba(3,12,30,.20)),url('./pastor-hero.webp.jpg')!important;background-position:center 34%;background-size:cover;background-repeat:no-repeat}
 @media(max-width:680px){.hero-showcase .hero-bg{background-position:center 32%}}
+
+
+/* Welcome title interaction: full-colour opening, then a compact roll-away tab */
+.hero-title-toggle{
+  cursor:pointer;
+  user-select:none;
+  transform-origin:center center;
+  transition:
+    left 1.15s cubic-bezier(.2,.8,.2,1),
+    top 1.15s cubic-bezier(.2,.8,.2,1),
+    width 1.15s cubic-bezier(.2,.8,.2,1),
+    font-size 1.15s cubic-bezier(.2,.8,.2,1),
+    letter-spacing 1.15s ease,
+    transform 1.15s cubic-bezier(.2,.8,.2,1),
+    opacity 1.15s ease,
+    color .8s ease,
+    text-shadow .8s ease;
+  outline:none;
+}
+.hero-title-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:12px;border-radius:8px}
+.hero-title-toggle.is-rolled{
+  position:absolute;
+  left:auto!important;
+  right:5.5%;
+  top:50%;
+  width:auto!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:12px 17px;
+  white-space:nowrap;
+  text-align:center;
+  font-size:15px!important;
+  line-height:1!important;
+  letter-spacing:.01em!important;
+  transform:translateY(-50%) rotate(90deg) scale(.88);
+  transform-origin:right center;
+  color:rgba(255,255,255,.72)!important;
+  text-shadow:none!important;
+  border:1px solid rgba(255,255,255,.48);
+  border-radius:30px;
+  background:rgba(5,22,49,.28);
+  backdrop-filter:blur(8px);
+  opacity:.86;
+  z-index:6;
+}
+.hero-title-toggle.is-rolled i{
+  color:inherit!important;
+  font-style:normal;
+}
+.hero-title-toggle.is-rolled:hover{
+  opacity:1;
+  border-color:var(--gold);
+  color:#fff!important;
+}
+@media(max-width:680px){
+ .hero-title-toggle.is-rolled{
+   right:4%;
+   font-size:12px!important;
+   padding:10px 13px;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-title-toggle{transition:none}
+}
