@@ -117,3 +117,57 @@
  .hero-clouds{height:24%}
 }
 @media(prefers-reduced-motion:reduce){.hero-clouds:before,.hero-clouds:after,.hero-clouds span{animation:none}}
+
+
+/* Final clean hero: no decorative frame, centered animated welcome */
+.hero-frame{display:none!important}
+.hero-showcase{height:100svh;min-height:620px;background:#06132d}
+.hero-showcase .hero-bg{
+  background:
+    linear-gradient(90deg,rgba(3,12,30,.68),rgba(4,17,42,.32) 58%,rgba(4,17,42,.22)),
+    linear-gradient(0deg,rgba(3,13,32,.42),transparent 58%),
+    url('https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=2200&q=90') center 36%/cover;
+}
+.hero-top{top:7.5%;left:8%;right:8%;padding:0}
+.hero-showcase .hero-content{
+  left:50%;top:49%;right:auto;width:min(92%,1050px);max-width:1050px;
+  transform:translate(-50%,-50%);text-align:center;
+  display:flex;flex-direction:column;align-items:center;
+}
+.hero-showcase h1{
+  font-size:clamp(72px,10.8vw,146px);
+  line-height:.9;letter-spacing:-.085em;
+  margin:0 0 36px;
+  animation:welcomeReveal 1.15s cubic-bezier(.2,.75,.25,1) both;
+}
+.hero-showcase h1 i{
+  display:inline-block;color:var(--gold);font-style:normal;
+  animation:hopeReveal 1.25s .2s cubic-bezier(.2,.75,.25,1) both;
+}
+.hero-showcase .gold{
+  align-self:center;border-radius:40px;padding:16px 30px;
+  animation:buttonReveal .9s .55s ease both;
+}
+.hero-clouds{z-index:2;height:28%;opacity:.75;filter:blur(23px)}
+.hero-bottom{z-index:3}
+@keyframes welcomeReveal{
+  from{opacity:0;transform:translateY(34px) scale(.97);filter:blur(9px)}
+  to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+@keyframes hopeReveal{
+  from{opacity:0;transform:translateY(20px);filter:blur(7px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+@keyframes buttonReveal{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:680px){
+  .hero-top{top:5%;left:7%;right:7%}
+  .hero-showcase .hero-content{top:49%;width:90%}
+  .hero-showcase h1{font-size:clamp(62px,15vw,94px);margin-bottom:30px}
+  .hero-clouds{height:25%;filter:blur(19px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-showcase h1,.hero-showcase h1 i,.hero-showcase .gold{animation:none}
+}
