@@ -256,3 +256,42 @@
 @media(prefers-reduced-motion:reduce){
  .hero-title-toggle{transition:none}
 }
+
+
+/* Scrolling invitation beneath the hero call-to-action */
+.hero-invitation{
+  width:min(760px,88vw);
+  margin:30px auto 0;
+  overflow:hidden;
+  position:relative;
+  padding:12px 0;
+  border-top:1px solid rgba(255,255,255,.22);
+  border-bottom:1px solid rgba(255,255,255,.22);
+  -webkit-mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent);
+}
+.invitation-track{
+  display:flex;
+  width:max-content;
+  animation:invitationScroll 28s linear infinite;
+}
+.invitation-track span{
+  flex:0 0 auto;
+  padding-right:56px;
+  color:rgba(255,255,255,.9);
+  font-size:10px;
+  line-height:1.7;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.invitation-track strong{color:var(--gold);font-weight:700}
+@keyframes invitationScroll{
+  from{transform:translateX(-50%)}
+  to{transform:translateX(0)}
+}
+@media(max-width:680px){
+ .hero-invitation{width:88vw;margin-top:25px;padding:10px 0}
+ .invitation-track span{font-size:8px;letter-spacing:.09em;padding-right:38px}
+}
+@media(prefers-reduced-motion:reduce){.invitation-track{animation:none;transform:none}}
