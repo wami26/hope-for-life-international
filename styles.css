@@ -47,3 +47,36 @@
 @media(max-width:850px){.hero-top{padding:20px 5% 0}.hero-showcase .hero-content{left:9%;top:49%}.hero-showcase h1{font-size:clamp(70px,12vw,112px)}}
 @media(max-width:680px){.hero-showcase{height:100svh;min-height:600px}.hero-top{padding:14px 6% 0}.hero-top header{height:62px}.hero-showcase .hero-content{left:8%;right:7%;top:48%;transform:translateY(-35%)}.hero-showcase h1{font-size:clamp(64px,15vw,92px);margin-bottom:30px}.hero-clouds{height:29%;filter:blur(17px)}.hero-top nav{background:#071a35}.hero-top nav a{color:#fff}}
 @media(prefers-reduced-motion:reduce){.hero-clouds:before,.hero-clouds:after,.hero-clouds span{animation:none}}
+
+
+/* Center the hero message precisely in the viewport */
+.hero-showcase .hero-content{
+  position:absolute;
+  left:50%;
+  top:50%;
+  right:auto;
+  width:min(90%, 1000px);
+  max-width:1000px;
+  margin:0;
+  padding:0;
+  transform:translate(-50%,-50%);
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.hero-showcase h1{
+  text-align:center;
+  margin:0 0 38px;
+}
+.hero-showcase .gold{align-self:center}
+@media(max-width:680px){
+  .hero-showcase .hero-content{
+    left:50%;
+    top:50%;
+    right:auto;
+    width:90%;
+    transform:translate(-50%,-50%);
+  }
+  .hero-showcase h1{margin-bottom:30px}
+}
