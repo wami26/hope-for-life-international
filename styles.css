@@ -357,3 +357,111 @@ footer p{font-family:var(--serif)!important;font-size:21px!important}
     url('./pastor.png') center 34%/cover no-repeat!important;
 }
 @media(max-width:680px){.hero-showcase .hero-bg{background-position:center 32%}}
+
+
+/* === Hope for Life: refined editorial sections below the existing hero === */
+:root{--paper:#f5f2eb;--ink:#182b43;--navy:#102e59;--blue:#1477bd;--gold:#eab83f}
+.about-section{position:relative;padding:clamp(82px,10vw,145px) 11% 92px;background:var(--paper);display:grid;grid-template-columns:1fr .88fr;gap:8%;align-items:center;overflow:hidden}
+.about-copy{max-width:590px}
+.about-copy .eyebrow,.ministries-section .eyebrow,.messages-section .eyebrow,.life-section .eyebrow{color:var(--blue)}
+.about-copy h2,.ministry-heading h2,.messages-heading h2,.life-copy h2{font:600 clamp(44px,5.4vw,72px)/1.04 var(--serif);letter-spacing:-.05em;color:var(--navy);margin:0 0 27px}
+.about-copy h2 i,.ministry-heading h2 i,.messages-heading h2 i,.life-copy h2 i{color:var(--blue);font-weight:500}
+.about-copy>p:not(.eyebrow){max-width:510px;color:#687587;font-size:13px;line-height:2}
+.about-copy .about-lead{font:500 20px/1.6 var(--serif)!important;color:#243c59!important}
+.about-visual{position:relative;min-height:470px;height:clamp(390px,43vw,590px);background:#d9e0e5;overflow:hidden}
+.about-visual:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,rgba(5,22,46,.48),transparent)}
+.about-visual img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}
+.image-caption{position:absolute;z-index:1;bottom:24px;left:26px;color:#fff;font-size:8px;letter-spacing:.22em}
+.about-values{grid-column:1/-1;display:flex;gap:clamp(30px,8vw,120px);border-top:1px solid #d9d5cc;padding-top:24px;margin-top:22px;color:#506077;font-size:10px;letter-spacing:.18em}
+.about-values b{color:var(--gold);font-weight:600;margin-right:9px}
+.story-refined{min-height:560px}
+.story-refined .storyphoto{background-image:linear-gradient(0deg,rgba(5,20,42,.12),rgba(5,20,42,.12)),url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1500&q=88');background-position:center;background-size:cover}
+.story-refined .storytext{display:flex;flex-direction:column;justify-content:center;padding:clamp(65px,9vw,125px) 12%}
+.story-refined .storytext h2{font-size:clamp(46px,5.4vw,72px)}
+.story-refined .storytext>p:not(.eyebrow){max-width:420px}
+.ministries-section{background:#102e59;color:#fff;padding:clamp(82px,10vw,135px) 11%}
+.ministries-section .eyebrow{color:#f0c968}
+.ministry-heading,.messages-heading{display:flex;align-items:end;justify-content:space-between;gap:45px;margin-bottom:48px}
+.ministry-heading h2{color:#fff;margin:0}
+.ministry-heading h2 i{color:#f0c968}
+.ministry-heading>p,.messages-heading>p{max-width:330px;margin:0 0 7px;color:rgba(255,255,255,.68);font-size:13px;line-height:2}
+.ministry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.ministry-card{min-height:390px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;position:relative;isolation:isolate;background-size:cover;background-position:center;overflow:hidden;transition:transform .45s ease}
+.ministry-card:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,rgba(5,18,39,.16),rgba(5,18,39,.88))}
+.ministry-card:hover{transform:translateY(-6px)}
+.ministry-card>span{font-size:8px;letter-spacing:.2em;color:#f4d78e}
+.ministry-card h3{font:600 clamp(27px,3vw,38px)/1.08 var(--serif);letter-spacing:-.035em;margin:0 0 13px;color:#fff}
+.ministry-card p{max-width:240px;margin:0;color:rgba(255,255,255,.78);font-size:11px;line-height:1.8}
+.ministry-one{background-image:url('https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=900&q=85')}
+.ministry-two{background-image:url('https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85')}
+.ministry-three{background-image:url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=85')}
+.section-footnote{margin:18px 0 0;color:rgba(255,255,255,.48);font-size:9px;line-height:1.7}
+.gather-refined{display:grid;grid-template-columns:1fr .82fr;align-items:center;gap:10%;padding:clamp(85px,10vw,135px) 11%;background:#1477bd}
+.gather-refined .gather-inner{max-width:570px}
+.gather-refined h2{font-size:clamp(48px,6vw,76px);margin-bottom:24px}
+.gather-refined h2 i{color:#f4d78e}
+.gather-refined .gather-inner>p:not(.eyebrow){max-width:460px;margin-bottom:30px}
+.service-panel{background:#f7f4ed;color:var(--navy);padding:15px 30px 25px}
+.service-panel>div{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:21px 0;border-bottom:1px solid #dedbd3}
+.service-panel>div span{grid-column:1/-1;font-size:8px;letter-spacing:.2em;color:#718096}
+.service-panel strong{font:600 20px var(--serif)}
+.service-panel b{font-size:11px;align-self:center;text-align:right;color:#51647d}
+.service-panel>a{display:flex;justify-content:space-between;padding-top:24px;font-size:9px;font-weight:700;letter-spacing:.16em}
+.service-panel>a span{color:#c38d16}
+.messages-section{background:var(--paper);padding:clamp(82px,10vw,130px) 11%}
+.messages-heading h2{margin:0}
+.messages-heading>p{color:#697687}
+.featured-message{display:grid;grid-template-columns:1.2fr .8fr;background:#fff;min-height:400px;box-shadow:0 18px 55px rgba(24,43,67,.07);transition:transform .35s ease}
+.featured-message:hover{transform:translateY(-4px)}
+.featured-image{position:relative;min-height:360px;background:linear-gradient(0deg,rgba(4,18,38,.38),rgba(4,18,38,.08)),url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1400&q=88') center/cover}
+.play-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--navy);padding-left:4px}
+.image-tag{position:absolute;left:28px;bottom:25px;color:#fff;font-size:8px;letter-spacing:.2em}
+.featured-copy{padding:clamp(35px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+.featured-copy h3{font:600 clamp(31px,3.7vw,46px)/1.08 var(--serif);color:var(--navy);letter-spacing:-.04em;margin:0 0 18px}
+.featured-copy>p:not(.eyebrow){font-size:12px;line-height:1.9;color:#697687}
+.featured-copy .under{align-self:flex-start;color:var(--navy)}
+.life-section{display:grid;grid-template-columns:.8fr 1.2fr;min-height:490px;background:#e8e4db}
+.life-copy{padding:clamp(65px,8vw,110px) 12%;display:flex;flex-direction:column;justify-content:center}
+.life-copy h2{font-size:clamp(45px,5vw,68px)}
+.life-copy>p:not(.eyebrow){font-size:12px;line-height:2;color:#687587;max-width:340px}
+.life-photo{min-height:420px;background:url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1500&q=88') center/cover}
+.contact{background:#f5f2eb}
+.contact form{background:#fff;padding:clamp(25px,4vw,48px);box-shadow:0 15px 45px rgba(24,43,67,.055)}
+.contact .button{padding:17px 24px}
+footer{padding:42px 9%;min-height:150px}
+footer>a:last-child{font-size:8px;letter-spacing:.17em}
+@media(max-width:850px){
+ .about-section{padding:85px 7%;gap:6%}
+ .about-visual{min-height:390px}
+ .ministries-section,.messages-section{padding-left:7%;padding-right:7%}
+ .gather-refined{padding-left:7%;padding-right:7%;gap:6%}
+ .ministry-card{min-height:340px;padding:20px}
+ .life-copy{padding:65px 8%}
+}
+@media(max-width:680px){
+ .about-section{grid-template-columns:1fr;padding:75px 7% 65px;gap:35px}
+ .about-copy h2,.ministry-heading h2,.messages-heading h2,.life-copy h2{font-size:clamp(43px,12vw,60px)}
+ .about-visual{height:390px;min-height:0}
+ .about-values{gap:22px;justify-content:space-between;flex-wrap:wrap;margin-top:0;font-size:8px}
+ .story-refined{grid-template-columns:1fr}
+ .story-refined .storyphoto{min-height:300px}
+ .story-refined .storytext{padding:65px 7% 75px}
+ .ministry-heading,.messages-heading{display:block;margin-bottom:32px}
+ .ministry-heading>p,.messages-heading>p{margin-top:20px}
+ .ministry-grid{grid-template-columns:1fr;gap:12px}
+ .ministry-card{min-height:310px}
+ .gather-refined{grid-template-columns:1fr;gap:38px;padding:75px 7%}
+ .gather-refined h2{font-size:clamp(48px,13vw,66px)}
+ .service-panel{padding:10px 22px 22px}
+ .messages-section{padding:75px 7%}
+ .featured-message{grid-template-columns:1fr}
+ .featured-image{min-height:260px}
+ .featured-copy{padding:34px 27px 40px}
+ .life-section{grid-template-columns:1fr}
+ .life-copy{padding:68px 7% 38px}
+ .life-photo{min-height:290px}
+ .contact{padding-top:75px;padding-bottom:75px}
+ .contact form{padding:25px 20px}
+ footer{padding:34px 7%;gap:18px}
+}
+@media(prefers-reduced-motion:reduce){.ministry-card,.featured-message{transition:none}}
